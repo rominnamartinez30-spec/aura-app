@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Aura</string>
+    <string name="saludo">Hola, %1$s</string>
+    <string name="mensaje_citas_semana">Tienes %1$d cita esta semana</string>
+    <string name="proximas_citas">Próximas citas</string>
+    <string name="ver_todas">Ver todas</string>
+    <string name="titulo_agregar_cita">Agregar Cita</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="titulo_aura">AURA</string>
+    <string name="subtitulo_bienvenida">Tu asistente de citas médicas</string>
+    <string name="btn_comenzar">Comenzar</string>
+    <string name="titulo_login">Iniciar Sesión</string>
+    <string name="label_correo">Correo electrónico</string>
+    <string name="label_contrasena">Contraseña</string>
+    <string name="btn_iniciar_sesion">Entrar</string>
+</resources>
